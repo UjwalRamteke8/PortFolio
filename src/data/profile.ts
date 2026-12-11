@@ -49,4 +49,9 @@ export const techCategories = [
     accent: "#c4b5fd",
     skills: ["Pydantic", "FastAPI", "Cursor", "Claude Desktop","NVDI Nemotron 3 Ultra"],
   },
+  {
+    title: "Core CS Fundamentals",
+    accent: "#c4b5fd",
+    skills: ["OOP", "DSA", "OS", "Computer Netwoking","DBMS"],
+  },
 ] as const;

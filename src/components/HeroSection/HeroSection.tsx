@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { Download, Eye, Github, Linkedin, X, CodeIcon} from "lucide-react";
+import { Download, Eye, Github, Linkedin, X } from "lucide-react";
+import { SiCodingninjas } from "react-icons/si";
 import CubeShowcase from "@/components/CubePortfolio/Cube";
 import {
   LEETCODE_URL,
@@ -73,7 +74,7 @@ const pills = [
   { label: "GitHub", href: GITHUB_URL, icon: Github },
   { label: "LinkedIn", href: LINKEDIN_URL, icon: Linkedin },
   { label: "LeetCode", href: LEETCODE_URL, icon: LeetCodeIcon },
-  { label: "Coding Ninjas", href: Coding_Nunjas_URL, icon: Code360 },
+  { label: "Coding Ninjas", href: Coding_Nunjas_URL, icon: SiCodingninjas }
 ];
 
 export default function HeroSection() {
