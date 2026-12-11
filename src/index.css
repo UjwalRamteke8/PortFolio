@@ -1,0 +1,105 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-fg);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-fg);
+  --color-border: var(--border);
+}
+
+@layer base {
+  :root {
+    --bg: #000000;
+    --fg: #fafafa;
+    --card: #121212;
+    --card-fg: #fafafa;
+    --primary: #0f0f0f;
+    --primary-foreground: #ffffff;
+    --muted: #1a1a1a;
+    --muted-fg: #6b6b6b;
+    --border: #3a3a3a;
+    --glass-bg: rgba(0, 0, 0, 0.8);
+    --glass-border: rgba(255, 255, 255, 0.08);
+  }
+
+  .dark {
+    --bg: #000000;
+    --fg: #fafafa;
+    --card: #121212;
+    --card-fg: #fafafa;
+    --primary: #0f0f0f;
+    --primary-foreground: #ffffff;
+    --muted: #1a1a1a;
+    --muted-fg: #6b6b6b;
+    --border: #3a3a3a;
+    --glass-bg: rgba(0, 0, 0, 0.8);
+    --glass-border: rgba(255, 255, 255, 0.08);
+  }
+
+  html,
+  body,
+  #root {
+    background-color: #000000;
+    color: var(--fg);
+    min-height: 100%;
+    max-width: 100%;
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+
+  ::selection {
+    background-color: rgba(139, 92, 246, 0.3);
+    color: var(--fg);
+  }
+
+  .glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, var(--fg) 0%, var(--muted-fg) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+.cube-stage {
+  --cube-size: min(62vw, 280px);
+  width: min(94vw, 420px);
+  height: min(94vw, 420px);
+}
+
+@media (min-width: 640px) {
+  .cube-stage {
+    --cube-size: 320px;
+    width: 460px;
+    height: 460px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cube-stage {
+    --cube-size: 340px;
+    width: 480px;
+    height: 480px;
+  }
+}

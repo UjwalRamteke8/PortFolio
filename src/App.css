@@ -1,0 +1,12 @@
+html,
+body,
+#root {
+  background-color: #000000;
+  color: #fafafa;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
