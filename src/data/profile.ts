@@ -10,7 +10,7 @@ export const profile = {
   name: "Ujwal Ramteke",
   role: "Software Developer",
   subtitle: "Software Developer • MERN & QA",
-  bio: "Computer Engineering graduate building full-stack MERN applications, RESTful APIs, and automated test suites.",
+  bio: "Building scalable full-stack web apps, resilient end-to-end FastAPI's, and zero-drift automated testing pipelines.",
   location: "Nagpur, India",
   avatar: "/avatar.jpg",
   monogram: "UR",
@@ -27,7 +27,7 @@ export const techCategories = [
   {
     title: "Languages & Web",
     accent: "#f5c16c",
-    skills: ["Java", "Python", "SQL", "Node.js", "Express.js", "React.js"],
+    skills: ["Java", "Python", "SQL", "Node.js", "Express.js", "React.js", "HTML5", "CSS" , "JS"],
   },
   {
     title: "Data & Databases",
@@ -45,9 +45,9 @@ export const techCategories = [
     skills: ["GitHub", "Docker", "Firebase", "AWS"],
   },
   {
-    title: "AI & AI Tools",
+    title: "AI & Developer Tools",
     accent: "#c4b5fd",
-    skills: ["Pydantic", "FastAPI", "Cursor", "Claude Desktop","NVDI Nemotron 3 Ultra"],
+    skills: ["Pydantic", "FastAPI", "Cursor", "Claude Desktop","NVIDIA Nemotron 3 Ultra"],
   },
   {
     title: "Core CS Fundamentals",
